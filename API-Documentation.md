@@ -1,0 +1,13 @@
+Welcome to the masterBlaster-dec wiki!
+Master Blaster is an implementation of Fantasy League. You can read more about it [here](https://github.com/agarwalparesh53/masterblaster)
+
+DEC stands for Data Engine - Core, this module is responsible for collecting game information from third party resources and passing it on for our Fantasy League to consume
+
+This document will list down the API documentation.
+We do have [Swagger2](http://swagger.io/) integrated and same can be addressed at the following [location](http://localhost:9000/mb/dec/swagger-ui.html#)
+However we still don't have a hosted solution
+Uptill that point in time we are adding a small documentation here
+
+DEC is Spring boot project with Actuators
+Management Port 9001
+Server Port 9000
