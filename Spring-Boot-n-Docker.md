@@ -1,0 +1,1 @@
+I have documented a small [document](https://docs.google.com/document/d/16PCDCr6iA4BHqlFHhY-VHT7EU5Qs6ZcYP-JWcGm7bLw/edit?usp=sharing) about how to use spring boot with docker
